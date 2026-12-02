@@ -1,11 +1,11 @@
 Summary:	Postgresql authentication for PAM
 Name:		pam-pgsql
 Version:	0.7.3.1
-Release:	2
+Release:	3
 Epoch:		1
 License:	GPLv2+
 Group:		System/Libraries
-Url:		https://sourceforge.net/projects/pam-pgsql
+Url:		https://sourceforge.net/projects/pam-pgsql/
 Source0:	http://ovh.dl.sourceforge.net/sourceforge/pam-pgsql/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
